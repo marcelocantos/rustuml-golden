@@ -1,0 +1,8 @@
+@startuml
+start
+repeat
+  :action fork_bar|
+  repeated label tail;
+repeatwhile (more?) is (yes)
+stop
+@enduml
